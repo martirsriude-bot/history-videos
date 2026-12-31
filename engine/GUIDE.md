@@ -5,8 +5,12 @@ Setup on a fresh machine: `bash engine/setup.sh`. Then, from the repo root, per 
 3. `... sheet` : one picture per scene in `work/<slug>/sheet.png`, plus overlap warnings. LOOK at it. Fix and repeat.
 4. `... video` : full render, a few minutes. Give it a 10-minute timeout, one episode at a time.
 
-## Daily upload limit (this overrides the number 5)
-Windsor's free trial allows 1 YouTube upload a day (counter resets at midnight Pacific time); paid plans allow up to 100. Call Windsor's get_current_user first. If is_paid is false, make and upload only 1 new episode, and tell the user why. If it is true, make 5.
+## Queue and daily upload limit (this overrides the number 5 and the choice of topics)
+1. Limit: call Windsor's get_current_user. If is_paid is false (free trial), only 1 YouTube upload a day is allowed (resets at midnight Pacific time), so today's number is 1. If it is true, today's number is 5.
+2. `queue.json` lists finished, checked episodes that wait for upload. Use them FIRST, in order; create new episodes only when the queue holds fewer than today's number. Their scripts are done: run tts and video, check the frames, upload. Title, description and tags are in the episode JSON.
+3. The user may have uploaded some by hand. Before uploading, read the titles on the channel (Windsor get_data for youtube, or https://www.youtube.com/@historyfansforyou/shorts). If a title is already there, do not upload it again: move it from queue.json to published.json with a note.
+4. After each upload remove the slug from queue.json in the same commit that adds it to published.json.
+The channel is now called "historia de debo" (@historyfansforyou, formerly "Lo que nadie te cuenta"); the Windsor account is the same, 307909.
 
 ## Episode fields
 `slug title description tags palette voice music scenes` ; optional `center:[lon,lat]`, `speed` (1.2).
