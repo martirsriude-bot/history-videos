@@ -5,6 +5,9 @@ Setup on a fresh machine: `bash engine/setup.sh`. Then, from the repo root, per 
 3. `... sheet` : one picture per scene in `work/<slug>/sheet.png`, plus overlap warnings. LOOK at it. Fix and repeat.
 4. `... video` : full render, a few minutes. Give it a 10-minute timeout, one episode at a time.
 
+## Daily upload limit (this overrides the number 5)
+Windsor's free trial allows 1 YouTube upload a day (counter resets at midnight Pacific time); paid plans allow up to 100. Call Windsor's get_current_user first. If is_paid is false, make and upload only 1 new episode, and tell the user why. If it is true, make 5.
+
 ## Episode fields
 `slug title description tags palette voice music scenes` ; optional `center:[lon,lat]`, `speed` (1.2).
 - palette: navy slate forest parchment plum. voice: am_michael am_fenrir af_heart bm_george bf_emma. music: semitones -4..5. Use a different palette for each of the day's five.

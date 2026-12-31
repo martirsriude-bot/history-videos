@@ -116,7 +116,7 @@ def frame(c,t):
     for sc,a in ((p,1-u),(s,u)):
         for ar in (sc.get("areas",[]) if i or a>.5 else []):
             if a<.01: continue
-            if sc is p and ar in s.get("areas",[]): continue
+            if i and sc is p and ar in s.get("areas",[]): continue
             if sc is s and i and ar in p.get("areas",[]): a=1
             pa=area(ar)
             c.save()
