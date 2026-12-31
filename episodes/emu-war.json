@@ -1,0 +1,321 @@
+{
+ "slug": "emu-war",
+ "palette": "forest",
+ "music": -2,
+ "title": "Australia Went to War With Birds. The Birds Won.",
+ "description": "1932: machine guns vs. emus. Guess who embarrassed themselves. #usa #history #shorts #emuwar #australia #funnyhistory #funfacts",
+ "tags": [
+  "emu war",
+  "australia",
+  "history",
+  "funny history",
+  "usa",
+  "fun facts",
+  "military history",
+  "maps"
+ ],
+ "scenes": [
+  {
+   "text": "In 1932, Australia went to war with a bunch of birds. And the birds won.",
+   "tag": "1932",
+   "cam": [
+    134,
+    -27,
+    5200
+   ],
+   "say": "In nineteen thirty-two, Australia went to war with a bunch of birds. And the birds won!",
+   "colors": {
+    "Australia": "gold"
+   },
+   "labels": [
+    {
+     "name": "AUSTRALIA",
+     "lon": 134,
+     "lat": -24
+    }
+   ]
+  },
+  {
+   "text": "Western Australia was full of World War One veterans, trying to grow wheat.",
+   "tag": "WHEAT COUNTRY",
+   "cam": [
+    118.5,
+    -29.5,
+    1700
+   ],
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "PERTH",
+     "lon": 115.86,
+     "lat": -31.95,
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "name": "WHEATBELT",
+     "lon": 118.8,
+     "lat": -32.6
+    }
+   ]
+  },
+  {
+   "text": "Then 20,000 emus showed up, like it was an all-you-can-eat buffet.",
+   "tag": "20,000 EMUS",
+   "cam": [
+    121,
+    -28.5,
+    2000
+   ],
+   "say": "Then twenty thousand emus showed up, like it was an all-you-can-eat buffet!",
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "PERTH",
+     "lon": 115.86,
+     "lat": -31.95,
+     "side": "left"
+    },
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      127,
+      -25.5
+     ],
+     "to": [
+      119.3,
+      -30.6
+     ],
+     "bend": 0.15
+    },
+    {
+     "from": [
+      127.5,
+      -28.5
+     ],
+     "to": [
+      119.6,
+      -31.2
+     ],
+     "bend": 0.1,
+     "delay": 1.4
+    }
+   ]
+  },
+  {
+   "text": "Did the farmers call a bird expert? No. They asked for machine guns. And the government said: sure, why the hell not.",
+   "tag": "1932",
+   "cam": [
+    134,
+    -29,
+    4600
+   ],
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "CANBERRA",
+     "lon": 149.13,
+     "lat": -35.28,
+     "side": "top"
+    },
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "text": "So in comes Major Meredith, with soldiers, two machine guns, and 10,000 rounds of ammo. For birds.",
+   "tag": "NOVEMBER 2",
+   "cam": [
+    118.5,
+    -30.4,
+    1000
+   ],
+   "say": "So in comes Major Meredith, with soldiers, two machine guns, and ten thousand rounds of ammo. For birds.",
+   "sub": "2 GUNS, 10,000 ROUNDS",
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "PERTH",
+     "lon": 115.86,
+     "lat": -31.95,
+     "side": "left"
+    },
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "text": "But the emus just scattered. Within a week, the army had burned through 2,500 rounds, and killed 200 birds at best.",
+   "tag": "WEEK ONE",
+   "cam": [
+    118.5,
+    -30.6,
+    800
+   ],
+   "say": "But the emus just scattered. Within a week, the army had burned through twenty-five hundred rounds, and killed two hundred birds, at best.",
+   "sub": "EMUS 1, ARMY 0",
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      118.4,
+      -31.1
+     ],
+     "to": [
+      116.6,
+      -29.2
+     ],
+     "color": "blue",
+     "bend": 0.2
+    },
+    {
+     "from": [
+      118.4,
+      -31.1
+     ],
+     "to": [
+      121,
+      -29.4
+     ],
+     "color": "blue",
+     "bend": -0.2,
+     "delay": 1.3
+    },
+    {
+     "from": [
+      118.4,
+      -31.1
+     ],
+     "to": [
+      121,
+      -32.6
+     ],
+     "color": "blue",
+     "bend": 0.15,
+     "delay": 1.6
+    }
+   ]
+  },
+  {
+   "text": "The major did point out that his men suffered no casualties. No crap, Major. The enemy had no guns.",
+   "tag": "CASUALTIES: 0",
+   "cam": [
+    118.5,
+    -30,
+    1300
+   ],
+   "say": "The major did point out that his men suffered no casualties. No crap, Major! The enemy had no guns.",
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "text": "Round two went better. He claimed 986 kills, with 9,860 bullets. That's ten bullets per bird.",
+   "tag": "ROUND TWO",
+   "cam": [
+    118.5,
+    -30.8,
+    900
+   ],
+   "say": "Round two went better. He claimed nine hundred eighty-six kills, with nine thousand, eight hundred and sixty bullets. That's ten bullets per bird.",
+   "sub": "10 BULLETS PER BIRD",
+   "colors": {
+    "Australia": "gold"
+   },
+   "cities": [
+    {
+     "name": "CAMPION",
+     "lon": 118.4,
+     "lat": -31.1,
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "text": "By mid-December, the army went home. The emus did not.",
+   "tag": "DECEMBER 1932",
+   "cam": [
+    124,
+    -28,
+    3000
+   ],
+   "colors": {
+    "Australia": "gold"
+   },
+   "outline": [
+    "Australia"
+   ],
+   "labels": [
+    {
+     "name": "STILL EMUS",
+     "lon": 122,
+     "lat": -25.5
+    }
+   ]
+  },
+  {
+   "text": "So if you're having a bad day at work, remember: somebody once lost a war to a turkey on stilts.",
+   "tag": "FINAL SCORE",
+   "cam": [
+    134,
+    -27,
+    5600
+   ],
+   "sub": "EMUS WIN",
+   "colors": {
+    "Australia": "green"
+   },
+   "labels": [
+    {
+     "name": "EMU TERRITORY",
+     "lon": 134,
+     "lat": -24
+    }
+   ]
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.12
+}

@@ -114,8 +114,8 @@ def frame(c,t):
     cc=lambda sc,n:COL[sc.get("colors",{}).get(n,"land")]
     for n,q in V: col=mix(cc(p,n),cc(s,n),u);fill(q,col);line(q,col,1.5)
     for sc,a in ((p,1-u),(s,u)):
-        for ar in sc.get("areas",[]):
-            if a<.01 or (sc is p and p is s): continue
+        for ar in (sc.get("areas",[]) if i or a>.5 else []):
+            if a<.01: continue
             if sc is p and ar in s.get("areas",[]): continue
             if sc is s and i and ar in p.get("areas",[]): a=1
             pa=area(ar)

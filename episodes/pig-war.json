@@ -1,0 +1,290 @@
+{
+ "slug": "pig-war",
+ "palette": "navy",
+ "music": 3,
+ "title": "The US and Britain Almost Went to War Over a Pig",
+ "description": "One potato thief, one angry farmer, five warships. The Pig War of 1859. #usa #ushistory #history #shorts #pigwar #washington #funnyhistory",
+ "tags": [
+  "pig war",
+  "us history",
+  "american history",
+  "san juan island",
+  "washington state",
+  "history",
+  "funny history",
+  "usa"
+ ],
+ "scenes": [
+  {
+   "text": "America and Britain almost went to war over a dead pig.",
+   "tag": "THE PIG WAR",
+   "cam": [
+    -105,
+    46,
+    6500
+   ],
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "labels": [
+    {
+     "name": "UNITED STATES",
+     "lon": -100,
+     "lat": 39
+    },
+    {
+     "name": "BRITISH TERRITORY",
+     "lon": -108,
+     "lat": 57
+    }
+   ]
+  },
+  {
+   "text": "It's 1859, and both countries claim the same little island, next to Vancouver Island. So both have people living on it. Genius.",
+   "tag": "1859",
+   "cam": [
+    -123.1,
+    48.4,
+    260
+   ],
+   "say": "It's eighteen fifty-nine, and both countries claim the same little island, next to Vancouver Island. So both have people living on it. Genius!",
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "borders": false,
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ],
+   "labels": [
+    {
+     "name": "VANCOUVER ISLAND",
+     "lon": -124,
+     "lat": 48.95,
+     "size": 36
+    }
+   ]
+  },
+  {
+   "text": "On June 15, an American named Lyman Cutlar catches a British pig eating his potatoes. And he shoots it.",
+   "tag": "JUNE 15, 1859",
+   "cam": [
+    -123.05,
+    48.5,
+    90
+   ],
+   "say": "On June fifteenth, an American named Lyman Cutlar catches a British pig eating his potatoes. And he shoots it!",
+   "borders": false,
+   "colors": {
+    "United States of America": "gold",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "THE CRIME SCENE",
+     "lon": -123.03,
+     "lat": 48.47,
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "text": "He offers ten bucks. The pig's owner wants a hundred. For a pig. In 1859.",
+   "tag": "$10 VS $100",
+   "cam": [
+    -123.05,
+    48.5,
+    80
+   ],
+   "say": "He offers ten bucks. The pig's owner wants a hundred! For a pig. In eighteen fifty-nine.",
+   "borders": false,
+   "colors": {
+    "United States of America": "gold",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "THE CRIME SCENE",
+     "lon": -123.03,
+     "lat": 48.47,
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "text": "The British threaten to arrest him, so the US sends in the Army. Because that's a normal response to bacon.",
+   "tag": "JULY 1859",
+   "cam": [
+    -123,
+    48.35,
+    240
+   ],
+   "borders": false,
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      -122.45,
+      47.75
+     ],
+     "to": [
+      -123,
+      48.4
+     ],
+     "color": "blue",
+     "bend": 0.15
+    }
+   ]
+  },
+  {
+   "text": "By the end of August, it's 461 Americans with 14 cannons, facing five British warships and more than 2,000 men.",
+   "tag": "AUGUST 1859",
+   "cam": [
+    -123.1,
+    48.4,
+    220
+   ],
+   "say": "By the end of August, it's four hundred sixty-one Americans with fourteen cannons, facing five British warships, and more than two thousand men.",
+   "sub": "461 VS 2,000+",
+   "borders": false,
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ],
+   "arrows": [
+    {
+     "from": [
+      -123.9,
+      48.25
+     ],
+     "to": [
+      -123.2,
+      48.45
+     ],
+     "color": "red",
+     "bend": 0.15
+    }
+   ]
+  },
+  {
+   "text": "The British admiral is told to land his troops. He basically says: hell no, I'm not starting a war over a damn pig.",
+   "tag": "THE SMART GUY",
+   "cam": [
+    -123.15,
+    48.45,
+    150
+   ],
+   "borders": false,
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "text": "So both sides just camp on the same island, together, for twelve years.",
+   "tag": "12 YEARS",
+   "cam": [
+    -123.05,
+    48.53,
+    75
+   ],
+   "borders": false,
+   "colors": {
+    "United States of America": "gold"
+   },
+   "cities": [
+    {
+     "name": "ENGLISH CAMP",
+     "lon": -123.15,
+     "lat": 48.585,
+     "side": "top"
+    },
+    {
+     "name": "AMERICAN CAMP",
+     "lon": -123.02,
+     "lat": 48.462,
+     "side": "bottom"
+    }
+   ]
+  },
+  {
+   "text": "Finally, in 1872, they let the German Kaiser decide. And he gives the islands to America.",
+   "tag": "1872",
+   "cam": [
+    -123.1,
+    48.4,
+    260
+   ],
+   "say": "Finally, in eighteen seventy-two, they let the German Kaiser decide. And he gives the islands to America.",
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "text": "Total casualties: one pig. And the most expensive potatoes in American history.",
+   "tag": "FINAL SCORE",
+   "cam": [
+    -123.05,
+    48.45,
+    700
+   ],
+   "sub": "1 PIG",
+   "colors": {
+    "United States of America": "blue",
+    "Canada": "red"
+   },
+   "cities": [
+    {
+     "name": "SAN JUAN ISLAND",
+     "lon": -123.08,
+     "lat": 48.53,
+     "side": "top"
+    }
+   ]
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.12
+}

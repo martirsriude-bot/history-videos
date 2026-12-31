@@ -1,0 +1,259 @@
+{
+ "slug": "gambia",
+ "palette": "plum",
+ "music": 1,
+ "title": "Why Is This Country Shaped Like a Spilled Drink?",
+ "description": "The Gambia is basically a river with a passport. Blame two empires that couldn't stand each other. #usa #history #shorts #gambia #africa #geography #maps",
+ "tags": [
+  "gambia",
+  "africa",
+  "geography",
+  "borders",
+  "history",
+  "funny history",
+  "maps",
+  "usa",
+  "fun facts"
+ ],
+ "scenes": [
+  {
+   "text": "This country looks like somebody spilled a drink across Senegal.",
+   "tag": "WHAT IS THIS?",
+   "cam": [
+    -15,
+    13.8,
+    750
+   ],
+   "colors": {
+    "Gambia": "gold"
+   },
+   "outline": [
+    "Gambia"
+   ],
+   "labels": [
+    {
+     "name": "SENEGAL",
+     "lon": -14.6,
+     "lat": 14.9
+    }
+   ]
+  },
+  {
+   "text": "Meet The Gambia. About 30 miles across at its widest, and around 300 miles long. It's basically a river with a passport.",
+   "tag": "THE GAMBIA",
+   "cam": [
+    -15.3,
+    13.5,
+    480
+   ],
+   "say": "Meet The Gambia. About thirty miles across at its widest, and around three hundred miles long. It's basically a river with a passport!",
+   "sub": "30 MILES WIDE",
+   "colors": {
+    "Gambia": "gold"
+   },
+   "outline": [
+    "Gambia"
+   ],
+   "cities": [
+    {
+     "name": "BANJUL",
+     "lon": -16.58,
+     "lat": 13.45,
+     "side": "top"
+    }
+   ]
+  },
+  {
+   "text": "So how did this happen? Britain and France fought over trade here for ages, like two drunk guys over the last taco.",
+   "tag": "1600s-1800s",
+   "cam": [
+    -5,
+    33,
+    6500
+   ],
+   "borders": false,
+   "colors": {
+    "United Kingdom": "red",
+    "France": "blue",
+    "Gambia": "gold"
+   },
+   "arrows": [
+    {
+     "from": [
+      -5,
+      50
+     ],
+     "to": [
+      -17.5,
+      14.5
+     ],
+     "color": "red",
+     "bend": -0.25
+    },
+    {
+     "from": [
+      -1.5,
+      46
+     ],
+     "to": [
+      -16.5,
+      15.3
+     ],
+     "color": "blue",
+     "bend": -0.12,
+     "delay": 1.3
+    }
+   ],
+   "labels": [
+    {
+     "name": "BRITAIN",
+     "lon": -2,
+     "lat": 55.5
+    },
+    {
+     "name": "FRANCE",
+     "lon": 3.5,
+     "lat": 46.5
+    }
+   ]
+  },
+  {
+   "text": "Britain wanted the river. France wanted pretty much everything around it.",
+   "tag": "1800s",
+   "cam": [
+    -14.8,
+    14,
+    900
+   ],
+   "colors": {
+    "Gambia": "red",
+    "Senegal": "blue"
+   },
+   "labels": [
+    {
+     "name": "FRANCE",
+     "lon": -14.6,
+     "lat": 14.9
+    },
+    {
+     "name": "BRITAIN",
+     "lon": -15,
+     "lat": 13.05
+    }
+   ]
+  },
+  {
+   "text": "Legend says a British warship sailed upriver firing its cannons, and wherever the balls landed: boom, that's the border.",
+   "tag": "THE LEGEND",
+   "cam": [
+    -15.2,
+    13.5,
+    430
+   ],
+   "say": "Legend says a British warship sailed upriver firing its cannons, and wherever the balls landed: boom! That's the border.",
+   "colors": {
+    "Gambia": "gold"
+   },
+   "arrows": [
+    {
+     "from": [
+      -16.7,
+      13.42
+     ],
+     "to": [
+      -14.1,
+      13.5
+     ],
+     "color": "red",
+     "bend": 0.06
+    }
+   ]
+  },
+  {
+   "text": "Great story. Almost certainly crap.",
+   "tag": "THE LEGEND",
+   "cam": [
+    -15.2,
+    13.5,
+    400
+   ],
+   "say": "Great story! Almost certainly crap.",
+   "sub": "NOPE",
+   "colors": {
+    "Gambia": "gold"
+   }
+  },
+  {
+   "text": "What really happened is way more boring. In 1889, they signed a deal: Britain gets about ten miles on each side of the river.",
+   "tag": "1889",
+   "cam": [
+    -15.2,
+    13.6,
+    520
+   ],
+   "say": "What really happened is way more boring. In eighteen eighty-nine, they signed a deal: Britain gets about ten miles on each side of the river.",
+   "sub": "10 MILES EACH SIDE",
+   "colors": {
+    "Gambia": "red",
+    "Senegal": "blue"
+   },
+   "outline": [
+    "Gambia"
+   ]
+  },
+  {
+   "text": "And the people who actually lived there? Yeah, nobody asked them. Classic empire move.",
+   "tag": "1889",
+   "cam": [
+    -14.8,
+    13.9,
+    800
+   ],
+   "colors": {
+    "Gambia": "gold",
+    "Senegal": "gold"
+   }
+  },
+  {
+   "text": "In 1965, The Gambia became independent, and got stuck with the weirdest shape in Africa.",
+   "tag": "1965",
+   "cam": [
+    -14.8,
+    13.7,
+    620
+   ],
+   "say": "In nineteen sixty-five, The Gambia became independent, and got stuck with the weirdest shape in Africa.",
+   "sub": "INDEPENDENCE",
+   "colors": {
+    "Gambia": "green"
+   },
+   "outline": [
+    "Gambia"
+   ]
+  },
+  {
+   "text": "So yes, this border exists because two empires couldn't stand each other's crap.",
+   "tag": "TODAY",
+   "cam": [
+    -13,
+    14.5,
+    1500
+   ],
+   "colors": {
+    "Gambia": "gold"
+   },
+   "outline": [
+    "Gambia"
+   ],
+   "labels": [
+    {
+     "name": "THE GAMBIA",
+     "lon": -15.3,
+     "lat": 12.6
+    }
+   ]
+  }
+ ],
+ "voice": "af_heart",
+ "speed": 1.12
+}
