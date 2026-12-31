@@ -1,0 +1,16 @@
+{"slug":"alaska","palette":"slate","voice":"am_michael","music":2,
+"title":"Why Did Russia Sell Alaska?",
+"description":"In 1867 Russia sold Alaska to the United States for $7.2 million. Here is why. #history #geography #shorts",
+"tags":["history","geography","alaska","russia","maps"],
+"scenes":[
+{"text":"Russia once owned Alaska, and sold it for seven million dollars.","tag":"ALASKA","cam":[-165,62,5200],"colors":{"Alaska":"gold"},"outline":["Alaska"],"labels":[{"name":"ALASKA","lon":-152,"lat":65}]},
+{"text":"Russian fur traders arrived in the 1700s, crossing the narrow sea from Siberia.","tag":"1700s","cam":[-172,62,4200],"borders":false,"colors":{"Russia":"red","Alaska":"red"},"arrows":[{"from":[163,60],"to":[-160,58],"bend":0.15,"color":"gold"}],"labels":[{"name":"SIBERIA","lon":170,"lat":66},{"name":"ALASKA","lon":-153,"lat":65}]},
+{"text":"But the colony was tiny, remote, and almost impossible to defend.","tag":"RUSSIAN AMERICA","cam":[-150,60,3600],"borders":false,"colors":{"Russia":"red","Alaska":"red"},"cities":[{"name":"SITKA","lon":-135.33,"lat":57.05,"side":"left"}]},
+{"text":"Next door was British territory, and Russia had just lost the Crimean War to Britain and its allies.","tag":"1856","cam":[-125,58,5200],"colors":{"Alaska":"red","Canada":"blue"},"labels":[{"name":"BRITISH TERRITORY","lon":-115,"lat":60},{"name":"ALASKA","lon":-153,"lat":65}]},
+{"text":"So rather than risk losing it for nothing, the Tsar decided to sell.","tag":"1860s","cam":[-150,62,3800],"colors":{"Alaska":"gold","Canada":"blue"},"outline":["Alaska"]},
+{"text":"In 1867, the United States bought it for 7.2 million dollars.","say":"In eighteen sixty-seven, the United States bought it for seven point two million dollars.","tag":"1867","sub":"$7.2 MILLION","cam":[-125,52,7500],"colors":{"Alaska":"blue","United States of America":"blue"},"labels":[{"name":"UNITED STATES","lon":-100,"lat":39},{"name":"ALASKA","lon":-153,"lat":65}]},
+{"text":"That's about two cents an acre.","tag":"1867","sub":"2¢ PER ACRE","cam":[-152,63,3600],"colors":{"Alaska":"blue"},"outline":["Alaska"]},
+{"text":"Critics mocked the deal. Then, in the 1890s, gold rushes brought crowds of prospectors north.","tag":"1890s","cam":[-150,63,3200],"colors":{"Alaska":"gold"},"cities":[{"name":"NOME","lon":-165.4,"lat":64.5,"side":"top"}]},
+{"text":"And in 1968, a giant oil field was found on its Arctic coast.","tag":"1968","cam":[-150,66,2600],"colors":{"Alaska":"blue"},"cities":[{"name":"PRUDHOE BAY","lon":-148.4,"lat":70.3,"side":"bottom"}]},
+{"text":"Today, Russia and Alaska are still neighbours, less than ninety kilometres apart.","tag":"TODAY","cam":[-169,65.7,900],"colors":{"Russia":"red","Alaska":"blue"},"labels":[{"name":"RUSSIA","lon":-173,"lat":66.4},{"name":"ALASKA","lon":-164.7,"lat":65.4},{"name":"BERING STRAIT","lon":-169,"lat":64.6,"size":34,"water":true}]}
+]}
