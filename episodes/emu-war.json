@@ -169,14 +169,14 @@
    ]
   },
   {
-   "text": "But the emus just scattered. Within a week, the army had burned through 2,500 rounds, and killed 200 birds at best.",
+   "text": "But the emus just scattered. Within a week, the army had burned through 2,500 rounds, and killed a few hundred birds at best.",
    "tag": "WEEK ONE",
    "cam": [
     118.5,
     -30.6,
     800
    ],
-   "say": "But the emus just scattered. Within a week, the army had burned through twenty-five hundred rounds, and killed two hundred birds, at best.",
+   "say": "But the emus just scattered. Within a week, the army had burned through twenty-five hundred rounds, and killed a few hundred birds, at best.",
    "sub": "EMUS 1, ARMY 0",
    "colors": {
     "Australia": "gold"
